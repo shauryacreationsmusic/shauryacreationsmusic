@@ -1,2 +1,13 @@
+<div align="center">
+
+<img src="https://shauryamusics.netlify.app/favicon.png" width="140" alt="ShauryaCreations logo" />
+
 # ShauryaCreations
-Official profile of ShauryaCreations — original songs, animated &amp; lyric videos by Shaurya Kashyap. Where sound becomes cinema. 🎵
+
+### Where sound becomes cinema.
+
+**Shaurya Kashyap — Lyricist • Composer • Producer**
+
+Original songs, animated videos and lyric videos.
+
+[
